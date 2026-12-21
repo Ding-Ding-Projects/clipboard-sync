@@ -60,3 +60,9 @@ Tests cover access control, validation, local Git persistence, watcher simulatio
 Windows clipboard behavior, firewall setup, installer operation and fresh-machine acceptance require separate Windows execution. Linux and browser checks do not establish those results.
 
 Build and publication dependencies are inventoried in [build documentation](docs/build-inventory.md). Actions builds and publishes without tests or lint; local results are recorded separately. [Native Windows acceptance](docs/native-acceptance.md) lists the remaining physical-machine checks.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
